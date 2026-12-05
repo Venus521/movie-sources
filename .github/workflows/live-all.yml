@@ -40,3 +40,15 @@ jobs:
           git commit -m "auto: 重建 live-all.m3u | ${N} 台"
           git pull --rebase origin main || true
           git push
+          echo "CHANGED=1" >> $GITHUB_ENV
+
+      - name: purge jsdelivr cache
+        if: env.CHANGED == '1'
+        run: |
+          sleep 10
+          for i in 1 2 3; do
+            R=$(curl -s "https://purge.jsdelivr.net/gh/Venus521/movie-sources@main/lives/live-all.m3u")
+            echo "$R"
+            echo "$R" | grep -q '"finished"' && break
+            sleep 15
+          done

@@ -61,19 +61,25 @@ def parse(text):
 
 
 def probe(item):
-    """返回 (group,name,url,alive,code)"""
+    """用 curl 判活（与真实播放环境一致；urllib 会因 TLS/重定向差异大量误杀）。
+    返回 (group,name,url,alive,code)"""
     g, n, u, _ = item
-    try:
-        req = urllib.request.Request(u, headers={"User-Agent": UA, "Range": "bytes=0-2047"})
-        with urllib.request.urlopen(req, timeout=10) as r:
-            code = r.getcode()
-            body = r.read(2048)
-            ctype = (r.headers.get("Content-Type") or "").lower()
-        text = body.decode("utf-8", "ignore")
-        alive = code == 200 and ("#EXTM3U" in text or "mpegurl" in ctype or "video" in ctype or "octet-stream" in ctype)
-        return g, n, u, alive, code
-    except Exception as e:
-        return g, n, u, False, str(e)[:40]
+    if not re.match(r"https?://", u, re.I):
+        return g, n, u, False, "bad-url"
+    last = "000"
+    for attempt in range(2):   # 死链复测一次，避免瞬时抖动误杀
+        try:
+            p = subprocess.run(
+                ["curl", "-sSL", "--max-time", "12", "-w", "\n@@%{http_code}", u],
+                capture_output=True, encoding="utf-8", errors="ignore", timeout=18,
+            )
+            body, _, code = p.stdout.rpartition("\n@@")
+            last = code.strip() if code else "000"
+            if last == "200" and ("#EXTM3U" in body[:3000] or ".ts" in body[:3000]):
+                return g, n, u, True, last
+        except Exception as e:
+            last = str(e)[:40]
+    return g, n, u, False, last
 
 
 def main():
@@ -153,6 +159,16 @@ def main():
         p = subprocess.run(["git", "-C", BASE, "push", "origin", "main"],
                            capture_output=True, text=True)
         print(p.stdout, p.stderr)
+        # 推完刷 CDN 缓存（最长 12 小时），保证 App 尽快拉到新版
+        try:
+            import time
+            time.sleep(8)
+            with urllib.request.urlopen(
+                "https://purge.jsdelivr.net/gh/Venus521/movie-sources@main/lives/live-all.m3u",
+                timeout=30) as r:
+                print("purge:", r.read(200).decode("utf-8", "ignore"))
+        except Exception as e:
+            print("purge 失败（不影响仓库内容）:", e)
 
 
 if __name__ == "__main__":
