@@ -1,0 +1,42 @@
+name: live-all
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"   # 每 6 小时（UTC），错开 movie.json 的 23 分
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-all
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: rebuild live-all.m3u
+        run: python build_live_all.py
+
+      - name: commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lives/live-all.m3u
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          N=$(grep -c '^#EXTINF' lives/live-all.m3u)
+          git commit -m "auto: 重建 live-all.m3u | ${N} 台"
+          git pull --rebase origin main || true
+          git push

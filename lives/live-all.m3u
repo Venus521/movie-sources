@@ -1,10 +1,9 @@
 #EXTM3U
-# 影视直播合并版 2026-12-05 | 精选207+全量3206+动漫39，URL去重，已剔除本轮实测死链
-# 分组顺序按实测可用率排列：央视/卫视/新闻/动漫最稳，海外/影视剧场/音乐综艺最易失效
-# 同名频道保留多个线路，App 会自动合并优选（支持叠加导入）
-# 在线原表：https://venus-hub.pages.dev/tv/live.m3u
-#          https://fastly.jsdelivr.net/gh/Venus521/tv-cdn@main/live.m3u
-#          https://venus-hub.pages.dev/tv/jp-anime.m3u
+# 影视直播 · 固定地址（内容自动重建，App 填一次永不再换）
+# 固定地址: https://fastly.jsdelivr.net/gh/Venus521/movie-sources@main/lives/live-all.m3u
+# 机制: 精选207 + 全量3206 + 动漫39 合并去重，剔除黑名单死链，按实测可用率排序
+# 重建: GitHub Actions 每 6 小时 | 深度测活: 本地 refresh_live_all_local.py
+# 注意: 海外频道按 IP 判区，国内直连多数不通，已沉到列表末尾
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 http://101.66.198.18:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
