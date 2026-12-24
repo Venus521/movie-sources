@@ -4,7 +4,7 @@
   "logo": "",
   "sites": [
     {
-      "key": "ruyi",
+      "key": "s1",
       "name": "如意资源",
       "type": 1,
       "api": "https://cj.rycjapi.com/api.php/provide/vod/",
@@ -14,7 +14,7 @@
       "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
     },
     {
-      "key": "lziapi",
+      "key": "s2",
       "name": "量子资源",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
@@ -24,17 +24,7 @@
       "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
     },
     {
-      "key": "ffzyapi",
-      "name": "非凡资源",
-      "type": 1,
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filter": 1,
-      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
-    },
-    {
-      "key": "bfzy",
+      "key": "s3",
       "name": "暴风资源",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod/",
@@ -44,7 +34,7 @@
       "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
     },
     {
-      "key": "dytt",
+      "key": "s4",
       "name": "电影天堂",
       "type": 1,
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
@@ -54,7 +44,107 @@
       "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
     },
     {
-      "key": "hongniu",
+      "key": "s5",
+      "name": "1080影院",
+      "type": 1,
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s6",
+      "name": "非凡资源·线1",
+      "type": 1,
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s7",
+      "name": "非凡资源·线2",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s8",
+      "name": "非凡资源·线3",
+      "type": 1,
+      "api": "http://ffzy1.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s9",
+      "name": "非凡资源·线4",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s10",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s11",
+      "name": "魔都资源·线1",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s12",
+      "name": "魔都资源·线2",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s13",
+      "name": "豪华资源",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s14",
+      "name": "极速资源",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s15",
       "name": "红牛资源",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -64,10 +154,70 @@
       "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
     },
     {
-      "key": "wujin",
+      "key": "s16",
+      "name": "虎牙资源",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s17",
       "name": "无尽资源",
       "type": 1,
       "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s18",
+      "name": "无尽资源·备",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s19",
+      "name": "最电影",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s20",
+      "name": "淘片",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s21",
+      "name": "小鸟DM",
+      "type": 1,
+      "api": "http://xydm.baicai.buzz/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": 1,
+      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "s22",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filter": 1,
