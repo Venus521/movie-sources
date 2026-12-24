@@ -216,15 +216,15 @@
   ],
   "lives": [
     {
-      "name": "全量合辑",
+      "name": "精选207台·已测活",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Venus521/movie-sources@main/lives/live-all.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/Venus521/tv-cdn@main/live-selected.m3u",
       "playerType": 1
     },
     {
-      "name": "精选207台",
+      "name": "全量2988台",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Venus521/tv-cdn@main/live-selected.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/Venus521/movie-sources@main/lives/live-all.m3u",
       "playerType": 1
     }
   ],
