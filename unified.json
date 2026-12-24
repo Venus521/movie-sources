@@ -212,16 +212,6 @@
       "quickSearch": 1,
       "filter": 1,
       "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
-    },
-    {
-      "key": "s22",
-      "name": "百度资源",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filter": 1,
-      "ext": "{\"danmu\":true,\"danmu_api\":\"https://dm.211.li/nonay\"}"
     }
   ],
   "lives": [
