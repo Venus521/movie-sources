@@ -1945,7 +1945,7 @@
       "key": "影探",
       "name": "影探",
       "type": 4,
-      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/?ac=list",
+      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/",
       "ext": {
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
