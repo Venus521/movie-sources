@@ -1,0 +1,7 @@
+弹幕地址（Marco 里填「弹幕设置」的服务地址，只填到 87654321 为止）
+主: https://precious-smakager-b2d3a9.netlify.app/87654321
+备: https://dm.211.li/nonay
+
+验证记录 2026-12-25:
+  搜索粉红女郎 -> animeId 5198610 (2003版)
+  第1集 episodeId 10201 -> 返回 9736 条弹幕
