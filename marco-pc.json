@@ -52,25 +52,27 @@
  "sites": [
   {
    "key": "hongniu",
-   "name": "红牛资源",
+   "name": "红牛",
    "type": 1,
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "liangzi",
-   "name": "量子资源",
+   "name": "量子",
    "type": 1,
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "wujin",
-   "name": "无尽资源",
+   "name": "无尽",
    "type": 1,
    "api": "https://api.wujinapi.me/api.php/provide/vod/",
    "searchable": 1,
@@ -108,11 +110,12 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "guangsu",
-   "name": "光速资源",
+   "name": "光速",
    "type": 1,
    "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
    "searchable": 1,
@@ -147,20 +150,22 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "feifan",
-   "name": "非凡资源",
+   "name": "非凡",
    "type": 1,
    "api": "http://cj.ffzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "ruyi",
-   "name": "如意资源",
+   "name": "如意",
    "type": 1,
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -178,11 +183,12 @@
     "欧美剧",
     "香港剧"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "360",
-   "name": "360资源",
+   "name": "360",
    "type": 1,
    "api": "https://360zy.com/api.php/provide/vod/",
    "searchable": 1,
@@ -200,40 +206,44 @@
     "欧美剧",
     "香港剧"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "haohua",
-   "name": "豪华资源",
+   "name": "豪华",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 0,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "zuida",
-   "name": "最大资源",
+   "name": "最大",
    "type": 1,
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 0,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "wolong",
-   "name": "卧龙资源",
+   "name": "卧龙",
    "type": 1,
    "api": "https://wolongzyw.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   },
   {
    "key": "jisu",
-   "name": "极速资源",
+   "name": "极速",
    "type": 1,
    "api": "https://jszyapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -273,38 +283,42 @@
    "header": {
     "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
    },
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "tiankong",
-   "name": "天空资源",
+   "name": "天空",
    "type": 1,
    "api": "https://api.tiankongapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "kuaiche",
-   "name": "快车资源",
+   "name": "快车",
    "type": 1,
    "api": "https://caiji.kczyapi.com/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "taopian",
-   "name": "淘片资源",
+   "name": "淘片",
    "type": 1,
    "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "49z",
-   "name": "49Z影视",
+   "name": "49Z",
    "type": 1,
    "api": "https://49zyw.com/api.php/provide/vod/",
    "searchable": 1,
@@ -346,7 +360,8 @@
     "体育赛事",
     "海外剧"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "dytt",
@@ -357,44 +372,12 @@
    "quickSearch": 0,
    "filterable": 0,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
-  },
-  {
-   "key": "1080",
-   "name": "1080影院",
-   "type": 1,
-   "api": "https://api.yzzy-api.com/inc/apijson.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "短剧大全",
-    "国产剧",
-    "大陆综艺",
-    "国产动漫",
-    "动作片",
-    "喜剧片",
-    "科幻片",
-    "恐怖片",
-    "爱情片",
-    "剧情片",
-    "战争片",
-    "记录片",
-    "韩国剧",
-    "欧美剧",
-    "香港剧",
-    "台湾剧",
-    "泰国剧",
-    "日韩动漫",
-    "欧美动漫",
-    "港台综艺",
-    "日韩综艺"
-   ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "huya",
-   "name": "虎牙资源",
+   "name": "虎牙",
    "type": 1,
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
    "searchable": 1,
@@ -425,17 +408,19 @@
     "欧美动漫"
    ],
    "filterable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "modu",
-   "name": "魔都资源",
+   "name": "魔都",
    "type": 1,
    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 0,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "feifan_yy",
@@ -473,7 +458,8 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "haiwaikan",
@@ -516,7 +502,8 @@
     "纪录片",
     "经典片"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "kuaifan",
@@ -525,16 +512,18 @@
    "api": "https://api.kuaifan.tv/api.php/provide/vod",
    "searchable": 1,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "richeng",
-   "name": "日诚影院",
+   "name": "日诚",
    "type": 1,
    "api": "http://tv.rcz168.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "wangwang",
@@ -544,11 +533,12 @@
    "playerType": 1,
    "searchable": 1,
    "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "maomi",
-   "name": "猫咪影院",
+   "name": "猫咪",
    "type": 1,
    "api": "http://zy.xmm.hk/api.php/provide/vod/",
    "searchable": 1,
@@ -560,65 +550,32 @@
     "综艺",
     "动漫"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
-  },
-  {
-   "key": "modu_dm",
-   "name": "魔都动漫",
-   "type": 1,
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
-  },
-  {
-   "key": "xiaoniao",
-   "name": "小鸟动漫",
-   "type": 1,
-   "api": "http://xydm.baicai.buzz/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
-  },
-  {
-   "key": "woniu",
-   "name": "蜗牛动漫",
-   "type": 1,
-   "api": "http://woniudm.woniu.cyou:20000/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
-  },
-  {
-   "key": "yingtu",
-   "name": "影图2K",
-   "type": 1,
-   "api": "https://cj.vodimg.top/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "guangsu2",
-   "name": "光速资源·2",
+   "name": "光速2",
    "type": 1,
    "api": "https://api.guangsuapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "wujin2",
-   "name": "无尽资源·2",
+   "name": "无尽2",
    "type": 1,
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "feifan2",
-   "name": "非凡资源·2",
+   "name": "非凡2",
    "type": 1,
    "api": "http://ffzy1.tv/api.php/provide/vod/",
    "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
@@ -652,11 +609,12 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "feifan3",
-   "name": "非凡资源·3",
+   "name": "非凡3",
    "type": 1,
    "api": "http://ffzy5.tv/api.php/provide/vod",
    "searchable": 1,
@@ -671,11 +629,12 @@
     "大陆综艺"
    ],
    "hide": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "dytt2",
-   "name": "电影天堂·2",
+   "name": "电影天堂2",
    "type": 1,
    "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -709,7 +668,82 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}"
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
+  },
+  {
+   "key": "modu_dm",
+   "name": "魔都动漫",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "动漫番剧"
+  },
+  {
+   "key": "xiaoniao",
+   "name": "小鸟动漫",
+   "type": 1,
+   "api": "http://xydm.baicai.buzz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "动漫番剧"
+  },
+  {
+   "key": "woniu",
+   "name": "蜗牛动漫",
+   "type": 1,
+   "api": "http://woniudm.woniu.cyou:20000/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "动漫番剧"
+  },
+  {
+   "key": "1080",
+   "name": "1080影院",
+   "type": 1,
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "短剧大全",
+    "国产剧",
+    "大陆综艺",
+    "国产动漫",
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "爱情片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "韩国剧",
+    "欧美剧",
+    "香港剧",
+    "台湾剧",
+    "泰国剧",
+    "日韩动漫",
+    "欧美动漫",
+    "港台综艺",
+    "日韩综艺"
+   ],
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "超清专线"
+  },
+  {
+   "key": "yingtu",
+   "name": "影图2K",
+   "type": 1,
+   "api": "https://cj.vodimg.top/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "超清专线"
   }
  ]
 }
