@@ -5,67 +5,96 @@
 
 ---
 
-## 一、该填哪个地址（只记这 4 行）
+## 一、该填哪个地址（只记这 2 行）
 
-| 用途 | 地址 | 给谁 |
+| 用途 | 地址 | 填在哪 |
 |---|---|---|
-| 点播 · 手机/平板 | `https://cdn.jsdelivr.net/gh/Venus521/movie-sources@main/play.json` | Marco 手机、TVBox、默影视、WinBox |
-| 点播 · 电脑 Marco | `https://cdn.jsdelivr.net/gh/Venus521/movie-sources@main/marco-pc.json` | 只给电脑版 Marco |
-| 直播 · 主 | `https://cdn.jsdelivr.net/gh/Venus521/movie-sources@main/live.m3u` | 全部 |
-| 直播 · 补充 | `https://cdn.jsdelivr.net/gh/Venus521/movie-sources@main/lives/live-all.m3u` | 全部（每 6 小时自动重建） |
-| 弹幕 | `https://precious-smakager-b2d3a9.netlify.app/87654321` | Marco 手机、TVBox、WinBox |
+| 点播 · 电脑 Marco | `https://gh-proxy.com/https://raw.githubusercontent.com/Venus521/movie-sources/main/marco-pc.json` | 只给电脑版 Marco（34 站） |
+| 点播 · 手机/平板/TVBox | `https://gh-proxy.com/https://raw.githubusercontent.com/Venus521/movie-sources/main/play.json` | Marco 手机、TVBox、默影视、WinBox（440 站） |
 
-> 电脑版 Marco 不认 `play.json` 里的 430 个 `type=3` 站（要靠安卓 jar 跑），填了会被整份丢弃、只剩网盘库，
-> 所以电脑单独用 `marco-pc.json`（44 个直连采集站）。
+直播、弹幕另填：
+
+| 用途 | 地址 |
+|---|---|
+| 直播 · 主 | `https://gh-proxy.com/https://raw.githubusercontent.com/Venus521/movie-sources/main/live.m3u` |
+| 直播 · 补充 | `https://gh-proxy.com/https://raw.githubusercontent.com/Venus521/movie-sources/main/lives/live-all.m3u` |
+| 弹幕 | `https://precious-smakager-b2d3a9.netlify.app/87654321` |
+
+> **为什么不用 jsDelivr 了**：`cdn.jsdelivr.net/...@main/` 对中国大陆缓存 6–12 小时，清了也被限流，
+> 改了源在软件里看不到变化。`gh-proxy.com` 是实时回源，改完刷新订阅就是新的。
+> 唯一要求：`gh-proxy` 偶尔换域名，失效时把前缀换成 `https://ghfast.top/` 或 `https://ghproxy.net/` 即可，后面半截不变。
+
+> **电脑版 Marco 只认直连采集站**，`play.json` 里靠安卓 jar 跑的 `type=3` 站会被整份丢弃，所以电脑单独用 `marco-pc.json`。
 
 ---
 
-## 二、文件清单
+## 二、电脑 Marco 的 34 站分组（订阅文件里写死了 `group` 字段，导入即分组）
+
+| 分组 | 条数 | 站点 |
+|---|---|---|
+| 主力影视 | 10 | 红牛、量子、无尽、光速、非凡、如意、360、豪华、最大、卧龙 |
+| 备用线路 | 19 | 极速、天空、快车、淘片、49Z、电影天堂、虎牙、魔都、非凡影院、海外看、快帆、日诚、旺旺短剧、猫咪、光速2、无尽2、非凡2、非凡3、电影天堂2 |
+| 动漫番剧 | 3 | 魔都动漫、小鸟动漫、蜗牛动漫 |
+| 超清专线 | 2 | 1080影院、影图2K |
+
+**已剔除（实测整库插广告）**：`bfzyapi.com` 暴风、`api.apibdzy.com` 百度、`ty.tyyszy5.com` 天涯影院。
+另外剔掉 ttps:// 拼错的失效入口和 6 条同接口重复项。
+
+---
+
+## 三、平板/手机怎么拿到同一套源（坚果云同步）
+
+Marco 不是账号登录同步，走的是**坚果云 WebDAV 中转**。每台设备各填一次：
+
+| 项 | 填什么 |
+|---|---|
+| WebDAV 地址 | `https://dav.jianguoyun.com/dav/` |
+| 账号 | 坚果云登录邮箱 |
+| 密码 | 坚果云网页版 →「账户信息 → 安全选项 → 添加应用」生成的**应用密码**（不是登录密码） |
+
+三个开关全开：自动云同步 / 同时同步我的订阅源配置 / 同时同步观看历史与收藏。
+注意：**隐私分组**里的订阅和站点只存本机、永不上传，别把要同步的订阅放进隐私组。
+
+---
+
+## 四、文件清单
 
 ### 正在用
 | 文件 | 站数 | 说明 |
 |---|---|---|
-| `play.json` | 447 | 全量点播源，手机/平板基准。按 `api+ext` 去过重（原 489，合并掉 42 条同源重复），key 全部唯一 |
-| `marco-pc.json` | 44 | 电脑 Marco 专用，只含 `type=1` 直连采集站，顶层结构对齐 `unified.json`（spider/wallpaper/logo/sites/lives/parses/flags） |
+| `play.json` | 440 | 全量点播源，手机/平板基准。按 `api+ext` 去过重，key 全唯一 |
+| `marco-pc.json` | 34 | 电脑 Marco 专用，`type=1` 直连采集站，站点带 `group` 分组字段 |
 | `live.m3u` | 2988 台 | 直播主源 |
-| `lives/live-all.m3u` | 3171 台 | 直播全量，GitHub Actions 每 6 小时重建并清 jsdelivr 缓存 |
+| `lives/live-all.m3u` | 3171 台 | 直播全量，Actions 每 6 小时重建 |
 | `lives/deadlist.json` | — | 直播死链黑名单（重建时自动排除） |
-| `danmu.txt` | — | 弹幕地址备忘（主 + 备） |
-| `lives/sea_intl.m3u` | — | 海外源补充 |
+| `danmu.txt` | — | 弹幕地址备忘 |
 | `loop.m3u` | — | 轮播/循环频道 |
 
-### 自动产物（不要手改，改了会被覆盖）
+### 自动产物（不要手改）
 | 文件 | 说明 |
 |---|---|
-| `movie.json` | `build_my_library.py` 生成 |
-| `movie-lite.json` | `build_my_library.py` 生成（59 站精简版） |
+| `movie.json` / `movie-lite.json` | `build_my_library.py` 生成 |
 
-### 废弃 / 历史副本（保留备查，别再往软件里填）
-| 文件 | 说明 |
-|---|---|
-| `full.json` | 旧 489 站副本，内容同旧 play.json |
-| `tvbox.json` | 旧 489 站副本（曾被误填成 Marco 的弹幕地址，会超时） |
-| `unified.json` | 早期 21 站合并版，WinBox 曾用 |
-| `unified-lite.json` | 早期 7 站版 |
-| `all.json` / `gao.json` / `niuhu.json` / `direct_sites.json` | 早期分段源 |
+### 废弃 / 历史副本（别往软件里填）
+`full.json`、`tvbox.json`、`unified.json`、`unified-lite.json`、`all.json`、`gao.json`、`niuhu.json`、`direct_sites.json`
 
 ---
 
-## 三、维护规则
+## 五、维护规则
 
 1. **源失效**：只改仓库，不动各软件里的地址。
-2. **点播失效**：从 `play.json` 里删掉挂掉那条 → `marco-pc.json` 同步重生成（只留 `type=1`）。
-3. **直播失效**：加进 `lives/deadlist.json`，Actions 下次重建自动剔除。
-4. **弹幕失效**：`danmu.txt` 里记了主备两个，换能通的那个。
+2. **点播失效**：从 `play.json` 删掉挂掉那条 → 再同步 `marco-pc.json`（只留 `type=1`）。
+3. **插广告的源**：整库插（跨 5 部以上都有贴片/角标/滚动字幕条）→ 删；只是某一部片偶发 → 不删源。
+4. **直播失效**：加进 `lives/deadlist.json`，Actions 下次重建自动剔除。
 5. **备份/同步上限 8 MB**：订阅条数越少越稳，重复的「合并仓」全部删掉。
-6. **jsdelivr 缓存**：`@main` 路径有 CDN 缓存（几分钟到几小时）。急着生效就访问
-   `https://purge.jsdelivr.net/gh/Venus521/movie-sources@main/文件路径` 清缓存，或在地址后加 `?v=日期`。
+6. **刷新订阅**：改完仓库在 Marco 里重进「订阅管理」点一下该订阅，或重启 App 即拉新。
 
 ---
 
-## 四、已知坑
+## 六、已知坑
 
 - 电脑版 Marco 启动时会把 `type=3` 站全部丢弃 → 必须用 `marco-pc.json`。
 - 订阅 JSON 顶层必须有 `spider / wallpaper / logo / sites / lives / parses / flags` 七个键，缺了整份解析失败。
-- `csp_*` 系列站共用同一个 jar，靠 `ext` 区分，**去重必须按 `api+ext`**，只按 `api` 会误删几十个站。
-- `fastly.jsdelivr.net` 对已存在文件缓存特别顽固，`cdn.jsdelivr.net` 相对跟手。
+- 站点级 `group` 字段电脑版 0.7.11 认，会直接生成分组 tab；手机版不认，只按订阅分组走。
+- `csp_*` 系列站共用同一个 jar，靠 `ext` 区分，**去重必须按 `api+ext`**。
+- 本机 `gh api contents` 写入时不要用 PowerShell 直接改内容，会把 JSON 转义弄坏；用 python 生成 base64 body 再 PUT。
