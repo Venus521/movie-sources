@@ -51,6 +51,55 @@
  ],
  "sites": [
   {
+   "key": "feifan_yy",
+   "name": "非凡影院",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "短剧",
+    "国产剧",
+    "大陆综艺",
+    "国产动漫",
+    "韩国剧",
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "爱情片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "欧美剧",
+    "香港剧",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺"
+   ],
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
+  },
+  {
+   "key": "feifan",
+   "name": "非凡",
+   "type": 1,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
+  },
+  {
    "key": "hongniu",
    "name": "红牛",
    "type": 1,
@@ -58,7 +107,7 @@
    "searchable": 1,
    "changeable": 1,
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "主力影视"
+   "group": "含广告线路"
   },
   {
    "key": "liangzi",
@@ -151,17 +200,7 @@
     "欧美综艺"
    ],
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "主力影视"
-  },
-  {
-   "key": "feifan",
-   "name": "非凡",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "主力影视"
+   "group": "含广告线路"
   },
   {
    "key": "ruyi",
@@ -218,7 +257,7 @@
    "searchable": 1,
    "filterable": 0,
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "主力影视"
+   "group": "含广告线路"
   },
   {
    "key": "zuida",
@@ -409,57 +448,7 @@
    ],
    "filterable": 1,
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "备用线路"
-  },
-  {
-   "key": "modu",
-   "name": "魔都",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "quickSearch": 1,
-   "searchable": 1,
-   "filterable": 0,
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "备用线路"
-  },
-  {
-   "key": "feifan_yy",
-   "name": "非凡影院",
-   "type": 1,
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "短剧",
-    "国产剧",
-    "大陆综艺",
-    "国产动漫",
-    "韩国剧",
-    "动作片",
-    "喜剧片",
-    "科幻片",
-    "恐怖片",
-    "爱情片",
-    "剧情片",
-    "战争片",
-    "记录片",
-    "欧美剧",
-    "香港剧",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺"
-   ],
-   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "备用线路"
+   "group": "含广告线路"
   },
   {
    "key": "haiwaikan",
@@ -561,7 +550,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
-   "group": "备用线路"
+   "group": "含广告线路"
   },
   {
    "key": "wujin2",
