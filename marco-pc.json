@@ -51,6 +51,17 @@
  ],
  "sites": [
   {
+   "key": "youzhi",
+   "name": "优质",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
+  },
+  {
    "key": "feifan_yy",
    "name": "非凡影院",
    "type": 1,
@@ -111,6 +122,17 @@
    ],
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
    "group": "主力影视"
+  },
+  {
+   "key": "juliang",
+   "name": "巨量",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "备用线路"
   },
   {
    "key": "jinying",
