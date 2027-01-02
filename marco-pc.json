@@ -60,6 +60,17 @@
    "filterable": 0,
    "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
    "group": "主力影视"
+  },
+  {
+   "key": "bfzy",
+   "name": "暴风（中英双语·无插播）",
+   "type": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "{\"danmu\":true,\"danmu_api\":\"https://precious-smakager-b2d3a9.netlify.app/87654321\"}",
+   "group": "主力影视"
   }
  ]
 }
